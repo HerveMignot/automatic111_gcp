@@ -1,0 +1,5 @@
+variable "project" {}
+variable "zone" {}
+
+variable "network" {}
+variable "iam" {}
